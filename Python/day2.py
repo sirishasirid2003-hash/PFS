@@ -52,6 +52,11 @@ print(d)
 #print(d)
 """
 
+a,b,c="tarun",23,9
+print(a,b,c)
+
+
+
 #Idnetifiers----> Names given to variables,functions,classes,modules....
 #they also follow the rules of variables...
 
