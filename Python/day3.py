@@ -58,7 +58,7 @@ print(type(data))
 valid= True
 print(valid)
 print(type(valid))
-"""
+
 
 #Typecasting---> Converting to one type to another
 #int--->float,bool,complex
@@ -74,6 +74,50 @@ print(d)
 e=bool(age)   #bool(anything)--->True,bool(nothing)--->False
 print(e)
 print(type(e))
+
+"""
+#float----> int,bool,complex
+Price=21.9
+b=int(Price)
+print(b)
+c=bool(Price)
+print(c)
+d=complex(Price)
+print(d)
+
+#bool----> int,float,complex
+Female=True
+b=int(Female)
+print(b)
+c=float(Female)
+print(c)
+d=complex(Female)
+print(d)
+
+#complex----> int,float,bool
+a=3+4j
+print(int(a.real))
+b=4+5j
+print(float(b.real))
+c=6+5j
+print(bool(c))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
